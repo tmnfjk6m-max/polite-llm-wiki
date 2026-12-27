@@ -1,6 +1,6 @@
 ---
 title: AGENT 使用與維護指南
-version: 0.1.0
+version: 0.2.0
 updated: 2026-12-27
 ---
 
@@ -60,7 +60,7 @@ updated: 2026-12-27
 
 ## 七、版本與發佈
 
-- 版本號：`v0.1.0`（初始版）。變更規則：內容新增 → MINOR；修正錯字／斷鏈／引用 → PATCH；大改結構 → MAJOR。
+- 版本號：`v0.2.0`（Skill 內化核心判準版；`v0.1.0` 初版）。變更規則：內容新增 → MINOR；修正錯字／斷鏈／引用 → PATCH；大改結構 → MAJOR。
 - 雙倉：GitHub 與 Gitee 同步推送 `main` 與對應 tag；Release 說明見 `更新日誌.md`。
 - 推送前必跑：`verify_sources.py --offline`、`lint_wiki.py`；推送後核對兩倉 HEAD 一致。
 

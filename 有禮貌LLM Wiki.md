@@ -3,7 +3,7 @@ title: 有禮貌LLM Wiki
 tags: [禮貌, 入口, MOC]
 created: 2026-12-27
 updated: 2026-12-27
-version: 0.1.0
+version: 0.2.0
 source: doubao-work
 ---
 
@@ -41,7 +41,7 @@ source: doubao-work
 
 ## 版本
 
-- 版本：**v0.1.0**
+- 版本：**v0.2.0**
 - 日期：2026-12-27
 - 來源：560 條已核（C 160／J 110／W 130／E 110／X 50）
 - 授權：MIT（見 [LICENSE](LICENSE)）

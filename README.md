@@ -1,6 +1,6 @@
 ---
 title: 有禮貌 LLM Wiki
-version: 0.1.0
+version: 0.2.0
 updated: 2026-12-27
 license: MIT
 ---
@@ -11,7 +11,8 @@ license: MIT
 
 - GitHub：<https://github.com/tmnfjk6m-max/polite-llm-wiki>
 - Gitee：<https://gitee.com/tmnfjk6m/polite-llm-wiki>（待建：現有 Gitee 權杖為倉庫級，無建倉權限；建倉後以 `tools/mirror_push.sh` 同步）
-- Release v0.1.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.1.0>
+- Release v0.2.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.2.0>
+- 舊版 v0.1.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.1.0>
 
 ## 這個 Wiki 有什麼
 
@@ -114,11 +115,11 @@ bash tools/mirror_push.sh                   # 推送 GitHub 與 Gitee（遠端�
 - 未核來源不得標「已核」，不得造 URL、DOI、ISBN；查無如實記缺口。
 - 每篇詞條至少 5 條來源（01 ≥ 20、02–05 各 ≥ 15），詞條末尾「引用來源」由來源表對應生成。
 - 變更後更新 `更新日誌.md`、`統計報表.md`，並跑 `lint_wiki.py` 至 exit 0。
-- 雙倉推送：GitHub 已發佈 v0.1.0；Gitee 待補建後以同一 tag 同步。
+- 雙倉推送：GitHub 已發佈 v0.2.0；Gitee 待補建後以同一 tag 同步。
 
 ## 版本
 
-目前版本 **v0.1.0**（2026-12-27）。詳細變更見 `更新日誌.md`。
+目前版本 **v0.2.0**（2026-12-27）。詳細變更見 `更新日誌.md`。
 
 ## 授權
 
