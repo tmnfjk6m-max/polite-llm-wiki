@@ -1,6 +1,6 @@
 ---
 title: AGENT 使用與維護指南
-version: 0.2.0
+version: 0.2.1
 updated: 2026-12-27
 ---
 
@@ -60,13 +60,13 @@ updated: 2026-12-27
 
 ## 七、版本與發佈
 
-- 版本號：`v0.2.0`（Skill 內化核心判準版；`v0.1.0` 初版）。變更規則：內容新增 → MINOR；修正錯字／斷鏈／引用 → PATCH；大改結構 → MAJOR。
+- 版本號：`v0.2.1`（文件狀態校正版；`v0.2.0` 為 Skill 內化核心判準版；`v0.1.0` 初版）。變更規則：內容新增 → MINOR；修正錯字／斷鏈／引用 → PATCH；大改結構 → MAJOR。
 - 雙倉：GitHub 與 Gitee 同步推送 `main` 與對應 tag；Release 說明見 `更新日誌.md`。
 - 推送前必跑：`verify_sources.py --offline`、`lint_wiki.py`；推送後核對兩倉 HEAD 一致。
 
 ## 八、待辦（不假裝已完成）
 
-- 三機 Obsidian（MacBook Air、MacBook Pro、Mac mini）安裝與同步：待 User 返家後另案。
+- 三機 Obsidian（MacBook Air、MacBook Pro、Mac mini）安裝與同步：已於 2026-12-27 完成。
 - 日本古典書簡／往来物原典覆蓋：目前 Crossref 索引不足，後續可補青空文庫、國會圖書館數位典藏；補前不得虛稱已有。
 - 自動化檢核紀錄留存與跨渠道串接：依實際環境逐步落地。
 

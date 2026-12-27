@@ -3,7 +3,7 @@ title: 有禮貌LLM Wiki
 tags: [禮貌, 入口, MOC]
 created: 2026-12-27
 updated: 2026-12-27
-version: 0.2.0
+version: 0.2.1
 source: doubao-work
 ---
 
@@ -41,11 +41,11 @@ source: doubao-work
 
 ## 版本
 
-- 版本：**v0.2.0**
+- 版本：**v0.2.1**
 - 日期：2026-12-27
 - 來源：560 條已核（C 160／J 110／W 130／E 110／X 50）
 - 授權：MIT（見 [LICENSE](LICENSE)）
 
 ## 三機 Obsidian 安裝
 
-本 vault 可直接在 Obsidian 開啟。MacBook Air、MacBook Pro、Mac mini 三機同步待 User 返家後另案安裝；安裝時以本倉 `有禮貌LLM Wiki.md` 為根入口，`有禮貌LLM Wiki/` 與 `來源庫/` 置於 vault 根層。
+本 vault 可直接在 Obsidian 開啟。MacBook Air、MacBook Pro、Mac mini 三機已於 2026-12-27 同步；安裝時以本倉 `有禮貌LLM Wiki.md` 為根入口，`有禮貌LLM Wiki/` 與 `來源庫/` 置於 vault 根層。

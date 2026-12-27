@@ -1,6 +1,6 @@
 ---
 title: 有禮貌 LLM Wiki
-version: 0.2.0
+version: 0.2.1
 updated: 2026-12-27
 license: MIT
 ---
@@ -10,8 +10,9 @@ license: MIT
 > 給 AI 與人的禮貌參考庫：把中華、日本、英語世界、歐陸與跨文化理論中關於「有禮貌」與「正式書信」的文獻，整理成可查、可引、可檢核的 Obsidian Wiki，並附上一道「對外發文必過」的禮貌技能。
 
 - GitHub：<https://github.com/tmnfjk6m-max/polite-llm-wiki>
-- Gitee：<https://gitee.com/tmnfjk6m/polite-llm-wiki>（待建：現有 Gitee 權杖為倉庫級，無建倉權限；建倉後以 `tools/mirror_push.sh` 同步）
-- Release v0.2.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.2.0>
+- Gitee：<https://gitee.com/tmnfjk6m/polite-llm-wiki>
+- Release v0.2.1：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.2.1>
+- 舊版 v0.2.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.2.0>
 - 舊版 v0.1.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.1.0>
 
 ## 這個 Wiki 有什麼
@@ -98,7 +99,7 @@ polite-llm-wiki/
 2. 把整個 `polite-llm-wiki/` 當作 vault 開啟（或把 `有禮貌LLM Wiki/` 與 `來源庫/` 複製到既有 vault）。
 3. 入口：`有禮貌LLM Wiki.md`；首頁：`有禮貌LLM Wiki/00-首頁.md`。
 4. 建議關閉「自動轉換內部連結」之外的干擾外掛；本 Wiki 用相對 Markdown 連結，不用外掛亦可讀。
-5. 三機（MacBook Air、MacBook Pro、Mac mini）的 Obsidian 安裝待皇上到家後另案執行（V10）。
+5. 三機（MacBook Air、MacBook Pro、Mac mini）的 Obsidian 已於 2026-12-27 同步至本倉版本；VM 亦已安裝 `有禮貌` Skill。
 
 ## 維護與檢核
 
@@ -115,11 +116,11 @@ bash tools/mirror_push.sh                   # 推送 GitHub 與 Gitee（遠端�
 - 未核來源不得標「已核」，不得造 URL、DOI、ISBN；查無如實記缺口。
 - 每篇詞條至少 5 條來源（01 ≥ 20、02–05 各 ≥ 15），詞條末尾「引用來源」由來源表對應生成。
 - 變更後更新 `更新日誌.md`、`統計報表.md`，並跑 `lint_wiki.py` 至 exit 0。
-- 雙倉推送：GitHub 已發佈 v0.2.0；Gitee 待補建後以同一 tag 同步。
+- 雙倉推送：GitHub 與 Gitee 均已開通；以 `tools/mirror_push.sh` 推送同一 tag。
 
 ## 版本
 
-目前版本 **v0.2.0**（2026-12-27）。詳細變更見 `更新日誌.md`。
+目前版本 **v0.2.1**（2026-12-27）。詳細變更見 `更新日誌.md`。
 
 ## 授權
 
@@ -130,4 +131,4 @@ MIT License，見 `LICENSE`。轉載或再利用來源文獻時，請同時遵�
 - 560 條來源中，部分 Crossref 條目為學術論文書目；摘要由原題與刊物資訊自動化整理，未逐篇精讀全文；需要引用具體論點時，請回到原文核對。
 - 日本古典「書簡／往来物」在 Crossref 索引覆蓋有限，本版以敬語指南與商務書信研究補足；後續版本可再擴充青空文庫、國會圖書館等古典書簡原典。
 - 類型與通道配額屬規劃參考，實際分布以文獻客觀內容分類，詳見 `來源庫/統計報表.md`。
-- 三機 Obsidian 同步、未來每次對外發文自動留痕，仍需在皇上本機環境逐步落地。
+- 三機 Obsidian 同步已於 2026-12-27 完成；未來每次對外發文自動留痕，仍需在皇上本機環境逐步落地。
