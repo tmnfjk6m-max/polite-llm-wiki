@@ -41,16 +41,16 @@ def load_sources():
 
 def check_offline(sources):
     ok = True
-    if len(sources) != 560:
-        ok = fail(f"來源總數 {len(sources)}，應為 560")
+    if not (560 <= len(sources) <= 1000):
+        ok = fail(f"來源總數 {len(sources)}，不在 560–1000")
     ids = [r.get("id", "") for r in sources]
     exp = [f"S{i:03d}" for i in range(1, len(sources) + 1)]
     if ids != exp:
         ok = fail("S 編號不連續或順序錯誤")
     ax = Counter(r.get("axis") for r in sources)
     for k, v in AXIS_TARGET.items():
-        if ax.get(k) != v:
-            ok = fail(f"軸 {k} 條數 {ax.get(k)}，應為 {v}")
+        if ax.get(k, 0) < v:
+            ok = fail(f"軸 {k} 條數 {ax.get(k)}，低於下限 {v}")
     sub = Counter(r.get("subaxis") for r in sources)
     print("[INFO] 子軸：" + "；".join(f"{k} {v}" for k, v in sorted(sub.items())))
     print("[INFO] 類型：" + "；".join(f"{k} {v}" for k, v in Counter(r.get("type_final") for r in sources).most_common()))

@@ -1,6 +1,6 @@
 ---
 title: 有禮貌 LLM Wiki
-version: 0.2.1
+version: 0.3.0
 updated: 2026-12-27
 license: MIT
 ---
@@ -11,7 +11,8 @@ license: MIT
 
 - GitHub：<https://github.com/tmnfjk6m-max/polite-llm-wiki>
 - Gitee：<https://gitee.com/tmnfjk6m/polite-llm-wiki>
-- Release v0.2.1：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.2.1>
+- Release v0.3.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.3.0>
+- 舊版 v0.2.1：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.2.1>
 - 舊版 v0.2.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.2.0>
 - 舊版 v0.1.0：<https://github.com/tmnfjk6m-max/polite-llm-wiki/releases/tag/v0.1.0>
 
@@ -120,7 +121,7 @@ bash tools/mirror_push.sh                   # 推送 GitHub 與 Gitee（遠端�
 
 ## 版本
 
-目前版本 **v0.2.1**（2026-12-27）。詳細變更見 `更新日誌.md`。
+目前版本 **v0.3.0**（2026-12-27）：完成 V4 抽樣覆核與 V7 斷言標籤，V3 配額缺口仍如實列帳。詳細變更見 `更新日誌.md`。
 
 ## 授權
 

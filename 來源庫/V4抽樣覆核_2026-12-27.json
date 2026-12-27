@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-27",
+  "seed": 20261227,
+  "sample": 56,
+  "match": 56,
+  "rows": [
+    {
+      "id": "S128",
+      "kind": "doi",
+      "target": "10.35135/casky.2022.20.165",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S071",
+      "kind": "doi",
+      "target": "10.5539/ies.v2n4p149",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S377",
+      "kind": "doi",
+      "target": "10.59324/ejtas.2023.1(5).70",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S123",
+      "kind": "doi",
+      "target": "10.1515/9780804764902-005",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S229",
+      "kind": "doi",
+      "target": "10.18704/kjjll.2021.12.91.109",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S287",
+      "kind": "doi",
+      "target": "10.1086/242859",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S421",
+      "kind": "doi",
+      "target": "10.3917/riges.332.0040",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S258",
+      "kind": "doi",
+      "target": "10.2492/jsir1981.17.457",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S097",
+      "kind": "doi",
+      "target": "10.12677/ml.2025.132164",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S242",
+      "kind": "doi",
+      "target": "10.4324/9781003380948-18",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S317",
+      "kind": "doi",
+      "target": "10.1007/978-3-031-81643-7_8",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S410",
+      "kind": "doi",
+      "target": "10.3406/simon.2011.1486",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S234",
+      "kind": "doi",
+      "target": "10.32319/gakkan/2018/vol21/ueda",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S553",
+      "kind": "doi",
+      "target": "10.1007/978-981-19-0687-9_14",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S396",
+      "kind": "doi",
+      "target": "10.23887/jpp.v57i2.81307",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S116",
+      "kind": "doi",
+      "target": "10.64649/yh.jydk.issn3080-2660.202603035",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S267",
+      "kind": "doi",
+      "target": "10.1587/bplus.7.54",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S203",
+      "kind": "doi",
+      "target": "10.1177/14614456231184090",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S423",
+      "kind": "doi",
+      "target": "10.3917/regli.118.0008",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S342",
+      "kind": "doi",
+      "target": "10.1177/23294906261429032",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S464",
+      "kind": "doi",
+      "target": "10.1515/9783110334845-034",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S470",
+      "kind": "doi",
+      "target": "10.1484/j.gsli.5.154067",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S173",
+      "kind": "doi",
+      "target": "10.21442/djs.2020.51.02",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S068",
+      "kind": "doi",
+      "target": "10.5040/9781350934085.ch-013",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S498",
+      "kind": "doi",
+      "target": "10.36684/12-2022-27-3-75-80",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S522",
+      "kind": "doi",
+      "target": "10.1093/acprof:oso/9780199892655.003.0010",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S100",
+      "kind": "doi",
+      "target": "10.69979/3041-0673.26.11.062",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S496",
+      "kind": "doi",
+      "target": "10.36684/166-1-2025-160-162",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S359",
+      "kind": "doi",
+      "target": "10.1515/pr-2016-0006",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S537",
+      "kind": "doi",
+      "target": "10.34120/0085-037-147-011",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S020",
+      "kind": "url",
+      "target": "https://ctext.org/xiao-xue",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S246",
+      "kind": "doi",
+      "target": "10.1002/whe.21525",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S278",
+      "kind": "doi",
+      "target": "10.1111/1754-0208.12930",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S428",
+      "kind": "doi",
+      "target": "10.1007/978-3-658-12717-6_6",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S138",
+      "kind": "doi",
+      "target": "10.5790/9789882205178-007",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S248",
+      "kind": "doi",
+      "target": "10.5823/jsees.41.0_18",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S328",
+      "kind": "doi",
+      "target": "10.4135/9781483329529.n19",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S347",
+      "kind": "doi",
+      "target": "10.24147/2413-6182.2025.12(4).836-849",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S216",
+      "kind": "doi",
+      "target": "10.15294/chie.v9i2.48521",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S539",
+      "kind": "doi",
+      "target": "10.1016/0378-2166(92)90006-w",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S487",
+      "kind": "doi",
+      "target": "10.18261/tfs.67.2.5",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S531",
+      "kind": "doi",
+      "target": "10.1075/pbns.337.06lee",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S095",
+      "kind": "doi",
+      "target": "10.12677/ml.2026.147719",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S530",
+      "kind": "doi",
+      "target": "10.1515/pr-2025-0034",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S210",
+      "kind": "doi",
+      "target": "10.21792/trijpn.2010..49.005",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S034",
+      "kind": "url",
+      "target": "https://ctext.org/xuner-sushuo",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S512",
+      "kind": "doi",
+      "target": "10.1558/eap.22415",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S190",
+      "kind": "doi",
+      "target": "10.1163/9789004253209_037",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S054",
+      "kind": "url",
+      "target": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/practical-writing/3%20shuxin.pdf",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S276",
+      "kind": "doi",
+      "target": "10.1353/bhb.2024.a936904",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S264",
+      "kind": "doi",
+      "target": "10.15733/jast.2012..52.341",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S411",
+      "kind": "doi",
+      "target": "10.1093/fs/li.3.366",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S391",
+      "kind": "doi",
+      "target": "10.1007/978-3-030-81747-3_2",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S155",
+      "kind": "doi",
+      "target": "10.1515/pr.2007.004",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S357",
+      "kind": "doi",
+      "target": "10.62837/2026.8.67",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    },
+    {
+      "id": "S475",
+      "kind": "doi",
+      "target": "10.2307/4135559",
+      "http_status": 200,
+      "recorded_status": "已核",
+      "match": true
+    }
+  ]
+}

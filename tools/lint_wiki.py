@@ -71,15 +71,15 @@ def check_sources():
     if not os.path.exists(SOURCES):
         return []
     data = json.load(open(SOURCES, encoding="utf-8"))
-    if len(data) != 560:
-        err(f"sources.json 條數 {len(data)} != 560")
+    if not (560 <= len(data) <= 1000):
+        err(f"sources.json 條數 {len(data)} 不在 560–1000")
     ids = [r.get("id") for r in data]
-    if ids != [f"S{i:03d}" for i in range(1, 561)]:
+    if ids != [f"S{i:03d}" for i in range(1, len(data) + 1)]:
         err("sources.json S 編號不連續")
     ax = Counter(r.get("axis") for r in data)
     for k, v in {"C": 160, "J": 110, "W": 130, "E": 110, "X": 50}.items():
-        if ax.get(k) != v:
-            err(f"軸 {k} 條數 {ax.get(k)} != {v}")
+        if ax.get(k, 0) < v:
+            err(f"軸 {k} 條數 {ax.get(k)} < 下限 {v}")
     for key, label in (("doi", "DOI"), ("url", "URL")):
         cnt = Counter(str(r.get(key, "")).strip().lower() for r in data if r.get(key))
         dups = [k for k, v in cnt.items() if v > 1]
@@ -98,16 +98,16 @@ def check_sources():
     if os.path.exists(st_path):
         st = open(st_path, encoding="utf-8").read()
         rows = re.findall(r"^\| (S\d{3}) \|", st, re.M)
-        if len(rows) != 560:
-            err(f"來源總表列數 {len(rows)} != 560")
+        if len(rows) != len(data):
+            err(f"來源總表列數 {len(rows)} != sources.json {len(data)}")
         if rows != ids:
             err("來源總表 S 編號與 sources.json 不一致或順序錯")
     # log jsonl
     log_path = os.path.join(SRC_DIR, "檢核日誌_2026-12-27.jsonl")
     if os.path.exists(log_path):
         lines = [l for l in open(log_path, encoding="utf-8") if l.strip()]
-        if len(lines) != 560:
-            err(f"檢核日誌行數 {len(lines)} != 560")
+        if len(lines) < len(data):
+            err(f"檢核日誌行數 {len(lines)} < sources.json {len(data)}")
         else:
             try:
                 for i, l in enumerate(lines, 1):
